@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>July Bakery</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "PingFang SC", "Microsoft Yahei", sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #fff8f0;
+            color: #333;
+        }
+        header {
+            background: #f2a7a7;
+            color: #fff;
+            text-align: center;
+            padding: 40px 16px 30px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.2rem;
+            letter-spacing: 1px;
+        }
+        header p {
+            margin-top: 12px;
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+        main {
+            max-width: 1000px;
+            margin: 24px auto 40px;
+            padding: 0 16px;
+        }
+        .intro {
+            background: #fff;
+            padding: 18px 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+            margin-bottom: 24px;
+            line-height: 1.6;
+        }
+        .intro h2 {
+            margin-top: 0;
+            font-size: 1.3rem;
+            border-left: 4px solid #f2a7a7;
+            padding-left: 10px;
+        }
+        .gallery-section h2 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            border-left: 4px solid #f2a7a7;
+            padding-left: 10px;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 16px;
+        }
+        figure {
+            background: #fff;
+            border-radius: 10px;
+            margin: 0;
+            padding: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+        }
+        figure img {
+            width: 100%;
+            border-radius: 8px;
+            display: block;
+        }
+        figcaption {
+            margin-top: 8px;
+            font-size: 0.95rem;
+        }
+        figcaption strong {
+            display: block;
+            margin-bottom: 4px;
+        }
+        .contact {
+            margin-top: 26px;
+            background: #fff;
+            padding: 18px 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+        }
+        .contact h2 {
+            margin-top: 0;
+            font-size: 1.3rem;
+            border-left: 4px solid #f2a7a7;
+            padding-left: 10px;
+        }
+        .contact a {
+            color: #e38787;
+            text-decoration: none;
+        }
+        .contact a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            font-size: 0.85rem;
+            color: #999;
+            padding: 16px 0 24px;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>July Bakery</h1>
+    <p>A Little Taste of July in Every Bite</p>
+</header>
+
+<main>
+    <section class="intro">
+        <h2>About</h2>
+        <p>
+            Sweet Moments, Freshly Baked.
+            Where Every Day Feels Like a Summer Treat.
+        </p>
+    </section>
+
+    <section class="gallery-section">
+        <h2>Cake</h2>
+        <div class="gallery-grid">
+            <figure>
+                <img src="images/Mango_Silk_Pillows.jpeg" alt="Mango Silk Pillows">
+                <figcaption>
+                    <strong>Mango Silk Pillows</strong>
+                    <strong>芒果绸绸枕</strong>
+                    <span>嫩生生，香甜得很</span>
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/Berry_Ribbon_Bloom.jpeg" alt="Berry Ribbon Bloom">
+                <figcaption>
+                    <strong>Berry Ribbon Bloom</strong>
+                    <strong>莓莓系带花</strong>
+                    <span>酸甜巴适，好看得板</span>
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/Matcha_Meadow_Sunset.jpeg" alt="Matcha Meadow Sunset">
+                <figcaption>
+                    <strong>Matcha Meadow Sunset</strong>
+                    <strong>抹茶暮色小方</strong>
+                    <span>清爽得板，安逸惨了</span>
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/Slow_Afternoon_Duo.jpeg" alt="Slow Afternoon Duo">
+                <figcaption>
+                    <strong>Slow Afternoon Duo</strong>
+                    <strong>慢午双享盘</strong>
+                    <span>慢慢耍，巴适生活</span>
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/Almond_Daydream_Loaves.jpeg" alt="Almond Daydream Loaves">
+                <figcaption>
+                    <strong>Almond Daydream Loaves</strong>
+                    <strong>杏仁碎碎梦</strong>
+                    <span>脆嘎嘎，香得很</span>
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/Cocoa_Velvet_Garden.jpeg" alt="Cocoa Velvet Garden">
+                <figcaption>
+                    <strong>Cocoa Velvet Garden</strong>
+                    <strong>可可绒绒花园</strong>
+                    <span>绵乎乎，巴适</span>
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/Coconut_Snowflakes.jpeg" alt="Coconut Snowflakes">
+                <figcaption>
+                    <strong>Coconut Snowflakes</strong>
+                    <strong>椰香小雪花</strong>
+                    <span>软糯糯，化嘴头</span>
+                </figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2>Contact Me</h2>
+        <p>
+            If you want recipe, find me at
+        </p>
+        <ul>
+            <li>Instagram: july_bakery007 / RedNote: JulyBakery007 </li>
+        </ul>
+    </section>
+</main>
+
+<footer>
+    © <span id="year"></span> Designed by Raina.
+</footer>
+
+<script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
